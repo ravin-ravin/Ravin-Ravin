@@ -6,7 +6,7 @@
 
 I'm Ravin, born in Tamilnadu(Ulundurpet), India, and now living in Bangalore.
 
-- 🔭 I’m working as a  DevOps  Engineer with MyVentis Technologies Pvt Ltd
+- 🔭 I’m working as a  Software  Engineer with Attica Gold Pvt Ltd
 
 ## 🛠️ Skills & Technologies
 <p align="center">
